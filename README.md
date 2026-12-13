@@ -66,3 +66,4 @@ History keeps the most recent 100 rolls per session, which you can save or clear
 Baby Audio Magic Dice is a product of Baby Audio. Windows is a trademark of Microsoft Corporation. All other product names belong to their respective owners.
 
 <!-- m:a3ba73c505 -->
+
